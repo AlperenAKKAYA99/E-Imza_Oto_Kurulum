@@ -1,8 +1,20 @@
 # E-İmzaTR Tek Tıkla Otomatik Kurulum Sistemi
 
-Gerekli **tüm 32-Bit ve 64-Bit** E-İmza sürücü, Java 8, ESYA imzalama istemcisi, Zamane zaman damgası ve sistem DLL paketlerini **256 MB sözlüklü Solid XZ/LZMA2 tekilleştirmesi ve SHA-256 bütünlük doğrulamasıyla doğrudan kendi içinde barındıran (`~224 MB`)** eksiksiz, %100 çevrimdışı, tek dosyalık modern Windows masaüstü kurulum uygulamasıdır.
+![E-İmza Otomatik Kurulum Sistemi Tanıtım Banner](assets/screenshots/banner.png)
 
-Son kullanıcıya yalnızca **`dist\E-Imza_Oto_Kurulum.exe`** dosyasını göndermeniz yeterlidir; yanında hiçbir ek dosya veya internet bağlantısı gerekmez ve içeriden ikinci bir açıcı `.exe` çalıştırmadan doğrudan uygulama belleğinde (saf C# `XzLzma2Decoder`) açılır.
+Gerekli **tüm 32-Bit ve 64-Bit** E-İmza sürücü, Java 8, ESYA imzalama istemcisi, Zamane zaman damgası ve sistem DLL paketlerini **256 MB sözlüklü Solid XZ/LZMA2 tekilleştirmesi ve SHA-256 bütünlük doğrulamasıyla doğrudan kendi içinde barındıran (`~223 MB`)** eksiksiz, %100 çevrimdışı, tek dosyalık modern Windows masaüstü kurulum uygulamasıdır.
+
+> **Hemen İndir:** Son kullanıcıya yalnızca [Releases v2.2.0](https://github.com/AlperenAKKAYA99/E-Imza_Oto_Kurulum/releases/tag/v2.2.0) sayfasındaki **`E-Imza_Oto_Kurulum.exe`** dosyasını iletmeniz yeterlidir; yanında hiçbir ek dosya veya internet bağlantısı gerekmez.
+
+---
+
+## Ekran Görüntüleri
+
+| Ana Kurulum Ekranı | Temiz Kurulum Modu |
+| :---: | :---: |
+| ![Ana Kurulum Ekranı](assets/screenshots/01-ana-ekran.png) | ![Temiz Kurulum Modu](assets/screenshots/02-temiz-kurulum.png) |
+| **Kurulum Sırasında** | **Kurulum Tamamlandı** |
+| ![Kurulum Sırasında](assets/screenshots/03-kurulum-sirasinda.png) | ![Kurulum Tamamlandı](assets/screenshots/04-kurulum-tamamlandi.png) |
 
 ---
 
@@ -20,7 +32,8 @@ eimza oto kurulum/
 ├── assets/                                 # Uygulama ikonu, kurumsal logo ve Windows UAC manifesti
 │   ├── app.ico                             # Şeffaf masaüstü ikonu
 │   ├── app.png                             # Kurumsal e-imza başlık logosu
-│   └── app.manifest                        # Yönetici yetkisi (UAC) ve Per-Monitor V2 DPI tanımı
+│   ├── app.manifest                        # Yönetici yetkisi (UAC) ve Per-Monitor V2 DPI tanımı
+│   └── screenshots/                        # Tanıtım banner'ı ve uygulama ekran görüntüleri
 ├── src/                                    # Modüler C# / WPF kaynak kodları
 │   ├── AssemblyInfo.cs                     # PE sürüm, ürün ve telif meta verileri (v2.2.0.0)
 │   ├── App.cs                              # Uygulama giriş noktası ve pencere başlatıcı
