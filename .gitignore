@@ -1,0 +1,12 @@
+# Derleme çıktıları
+dist/
+obj/
+tools/BundlePacker.exe
+tools/PeCheckSumTool.exe
+tests/TestRunner.exe
+tests/*.log
+
+# Çalışma zamanı ve geliştirme günlükleri
+logs/
+*.pdb
+*.tmp
