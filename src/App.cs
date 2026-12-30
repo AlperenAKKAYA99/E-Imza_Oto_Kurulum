@@ -18,7 +18,7 @@ namespace EImzaOtoKurulum
         public static void Main(string[] args)
         {
             bool createdNew;
-            _singleInstanceMutex = new Mutex(true, "Local\\EImzaTR_OtoKurulum_SingleInstance_v3", out createdNew);
+            _singleInstanceMutex = new Mutex(true, "Local\\EImza_OtoKurulum_SingleInstance_v3", out createdNew);
             if (!createdNew)
             {
                 MessageBox.Show("E-İmza Kurulum Yardımcısı zaten açık.", "Bilgi", MessageBoxButton.OK, MessageBoxImage.Information);

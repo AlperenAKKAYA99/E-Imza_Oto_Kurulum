@@ -1,4 +1,4 @@
-# E-İmzaTR Tek Tıkla Otomatik Kurulum Sistemi
+# E-İmza Tek Tıkla Otomatik Kurulum Sistemi
 
 ![E-İmza Otomatik Kurulum Sistemi Tanıtım Banner](assets/screenshots/banner.png)
 

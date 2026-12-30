@@ -92,11 +92,11 @@ namespace EImzaOtoKurulum
                 var result = new InstallRunResult();
                 result.TotalSteps = selectedSteps.Count;
 
-                string stagingRoot = Path.Combine(Path.GetTempPath(), "EImzaTR_OtoKurulum_" + Guid.NewGuid().ToString("N").Substring(0, 8));
+                string stagingRoot = Path.Combine(Path.GetTempPath(), "EImza_OtoKurulum_" + Guid.NewGuid().ToString("N").Substring(0, 8));
                 Directory.CreateDirectory(stagingRoot);
 
                 LogHighlight("==================================================");
-                LogHighlight("E-İmzaTR Otomatik Kurulum Motoru Başlatıldı");
+                LogHighlight("E-İmza Otomatik Kurulum Motoru Başlatıldı");
                 LogInfo(string.Format("Çalışma Modu: {0} | Mimari: {1}",
                     options.SilentMode ? "Sessiz (Tıklamasız Otomatik)" : "Etkileşimli Sihirbaz",
                     Environment.Is64BitOperatingSystem ? "64-Bit Windows" : "32-Bit Windows"));
@@ -556,7 +556,7 @@ namespace EImzaOtoKurulum
         {
             try
             {
-                string dir = Path.Combine(Path.GetTempPath(), "EImzaTR_Tani_" + Guid.NewGuid().ToString("N").Substring(0, 6));
+                string dir = Path.Combine(Path.GetTempPath(), "EImza_Tani_" + Guid.NewGuid().ToString("N").Substring(0, 6));
                 Directory.CreateDirectory(dir);
                 return dir;
             }
@@ -1080,7 +1080,7 @@ namespace EImzaOtoKurulum
                 string logPath = Path.Combine(logDir, "Kurulum_Raporu.log");
                 var sb = new StringBuilder();
                 sb.AppendLine("============================================================");
-                sb.AppendLine("  E-İMZATR OTOMATİK KURULUM SİSTEMİ - KURULUM RAPORU");
+                sb.AppendLine("  E-İMZA OTOMATİK KURULUM SİSTEMİ - KURULUM RAPORU");
                 sb.AppendLine("  Tarih: " + DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss"));
                 sb.AppendLine("  Bilgisayar: " + Environment.MachineName + " (" + (Environment.Is64BitOperatingSystem ? "64-Bit" : "32-Bit") + ")");
                 sb.AppendLine("============================================================");
